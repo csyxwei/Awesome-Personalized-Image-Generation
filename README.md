@@ -2140,6 +2140,10 @@ Arxiv 2018.  / [PDF](https://arxiv.org/abs/1812.01161)
 Public benchmark and comparison site for text-to-image models with side-by-side outputs, pass-rate summaries, and methodology pages.<br>
 [Website](https://imagebench.ai)
 
+**LongBanana**<br>
+A benchmark of 90 image synthesis tasks that test whether models preserve identities, attributes and relationships across 32 reference images per task.<br>
+[Website](https://www.long-banana.com/) / [Paper](https://arxiv.org/abs/2611.06856)
+
 ## Related Surveys
 
 **Personalized Generation In Large Model Era: A Survey**<br>
